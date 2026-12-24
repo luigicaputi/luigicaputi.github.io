@@ -9,6 +9,7 @@ profile:
   image: Image_Ober.jpg
   address: >
     <p>Università di Modena e Reggio Emilia</p>
+	<p>Dipartimento di Scienze Fisiche, Informatiche e Matematiche</p>
     <p>Via Campi 213/A</p>
     <p>41125 Modena</p>
 
